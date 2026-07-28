@@ -1,0 +1,7 @@
+/prompts/__pycache__/
+/ressources/__pycache__/
+/tools/__pycache__/
+/test/__pycache__/
+/__pycache__/
+/.venv
+/model/Bonsai-8B-Q1_0.gguf
